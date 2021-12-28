@@ -7,3 +7,5 @@ In addition, `nodesynth` will be able to run on JACK, and eventually LV2 and VST
 ## Project Status
 
 `nodesynth` is still in *very* early development. Project timelines will be posted as I have them.
+
+The project's VERY BASIC functionality *should*, in theory, work if I could get it to compile. Currently there is a linker error with the library functions that I'm using, and I suspect the issue is with my CMakeLists, but I'm not entirely sure.
